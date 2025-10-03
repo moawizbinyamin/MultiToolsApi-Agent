@@ -1,0 +1,85 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+body {
+  margin: 0;
+  font-family: 'Orbitron', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: #000000;
+  overflow-x: hidden;
+}
+
+code {
+  font-family: 'JetBrains Mono', source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+/* Cyberpunk scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1a1a1a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #00ffff;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #ff00ff;
+}
+
+/* Custom components */
+.cyber-button {
+  @apply bg-transparent border-2 border-cyber-primary text-cyber-primary px-6 py-3 rounded-none font-cyber font-bold uppercase tracking-wider transition-all duration-300 hover:bg-cyber-primary hover:text-cyber-darker hover:shadow-[0_0_20px_rgba(0,255,255,0.5)] active:scale-95;
+}
+
+.cyber-input {
+  @apply bg-cyber-gray border border-cyber-primary text-cyber-light px-4 py-3 rounded-none font-mono focus:outline-none focus:border-cyber-secondary focus:shadow-[0_0_10px_rgba(255,0,255,0.3)] placeholder-cyber-primary;
+}
+
+.cyber-card {
+  @apply bg-cyber-gray border border-cyber-primary p-6 rounded-none transition-all duration-300 hover:border-cyber-secondary hover:shadow-[0_0_20px_rgba(0,255,255,0.2)];
+}
+
+.neon-text {
+  @apply text-cyber-primary drop-shadow-[0_0_5px_rgba(0,255,255,0.8)];
+}
+
+.pink-neon-text {
+  @apply text-cyber-secondary drop-shadow-[0_0_5px_rgba(255,0,255,0.8)];
+}
+
+.yellow-neon-text {
+  @apply text-cyber-accent drop-shadow-[0_0_5px_rgba(255,255,0,0.8)];
+}
+
+/* Grid background */
+.cyber-grid-bg {
+  background-image: 
+    linear-gradient(rgba(0,255,255,0.1) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0,255,255,0.1) 1px, transparent 1px);
+  background-size: 50px 50px;
+}
+
+/* Scan line effect */
+.scan-line {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, #00ffff, transparent);
+  animation: scan 3s linear infinite;
+  z-index: 1000;
+  pointer-events: none;
+}

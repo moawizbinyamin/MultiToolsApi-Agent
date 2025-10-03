@@ -1,0 +1,401 @@
+listing_id,city,area,monthly_rent_PKR,rooms_available,amenities,availability
+H-0001,Multan,Gulgasht Colony,14932,1,"['Separate washroom', 'Parking', 'Security guard', 'WiFi']",Available
+H-0002,Islamabad,Blue Area,16177,4,"['Security guard', 'Parking', 'Furnished', 'Mess facility', 'Separate washroom', 'Attached bathroom', 'Laundry service']",Not Available
+H-0003,Multan,Shah Rukn-e-Alam,24030,4,"['Mess facility', 'Security guard', 'Electricity backup', 'Attached bathroom', 'Separate washroom']",Available
+H-0004,Lahore,Gulberg,16815,4,"['Parking', 'Attached bathroom', 'Laundry service', 'Security guard', 'Mess facility']",Available
+H-0005,Multan,Gulgasht Colony,25417,1,"['Parking', 'Water supply', 'Attached bathroom', 'Mess facility']",Not Available
+H-0006,Lahore,Wapda Town,15961,2,"['Separate washroom', 'WiFi', 'Furnished', 'Electricity backup']",Available
+H-0007,Karachi,Gulshan-e-Iqbal,13143,3,"['Parking', 'AC room', 'Electricity backup', 'Water supply']",Not Available
+H-0008,Islamabad,F-8,18189,4,"['Shared kitchen', 'Furnished', 'Water supply', 'Electricity backup', 'Security guard', 'Separate washroom']",Available
+H-0009,Multan,Shah Rukn-e-Alam,16602,2,"['Security guard', 'Separate washroom', 'Furnished', 'WiFi', 'Laundry service', 'Attached bathroom', 'AC room']",Available
+H-0010,Peshawar,Hayatabad,28138,1,"['Mess facility', 'Nearby bus stop', 'Parking', 'Security guard', 'Separate washroom', 'Water supply']",Available
+H-0011,Lahore,DHA,17014,1,"['Shared kitchen', 'Separate washroom', 'AC room', 'Laundry service']",Not Available
+H-0012,Rawalpindi,Chandni Chowk,11295,4,"['Water supply', 'Nearby bus stop', 'Laundry service', 'Furnished', 'Electricity backup']",Not Available
+H-0013,Islamabad,Bahria Town,11105,2,"['Water supply', 'Separate washroom', 'Laundry service', 'Mess facility', 'Shared kitchen', 'Security guard', 'AC room']",Not Available
+H-0014,Multan,Gulgasht Colony,12440,2,"['WiFi', 'Water supply', 'AC room', 'Security guard']",Not Available
+H-0015,Islamabad,Blue Area,16600,1,"['Furnished', 'Mess facility', 'Water supply', 'Attached bathroom', 'Shared kitchen', 'Laundry service']",Available
+H-0016,Lahore,DHA,12918,3,"['AC room', 'Parking', 'Security guard', 'Attached bathroom', 'Separate washroom', 'WiFi', 'Electricity backup']",Not Available
+H-0017,Multan,Chowk Kumharanwala,9356,3,"['Laundry service', 'Water supply', 'WiFi', 'AC room', 'Shared kitchen', 'Security guard', 'Furnished']",Available
+H-0018,Lahore,Johar Town,26010,1,"['AC room', 'Laundry service', 'Mess facility', 'Shared kitchen', 'WiFi']",Available
+H-0019,Multan,Gulgasht Colony,17696,3,"['AC room', 'Nearby bus stop', 'Water supply', 'Electricity backup', 'Mess facility']",Not Available
+H-0020,Multan,Shah Rukn-e-Alam,16707,2,"['Parking', 'Security guard', 'Attached bathroom', 'Water supply', 'Mess facility']",Available
+H-0021,Karachi,Clifton,20032,4,"['Separate washroom', 'Electricity backup', 'AC room', 'Mess facility', 'Laundry service', 'Nearby bus stop', 'Shared kitchen']",Available
+H-0022,Karachi,Korangi,29136,3,"['Furnished', 'Separate washroom', 'Electricity backup', 'Laundry service', 'Nearby bus stop', 'WiFi', 'Shared kitchen']",Not Available
+H-0023,Peshawar,Hayatabad,14082,4,"['Parking', 'Separate washroom', 'Furnished', 'Security guard']",Not Available
+H-0024,Karachi,Korangi,29408,2,"['Nearby bus stop', 'Attached bathroom', 'Mess facility', 'Shared kitchen', 'Security guard']",Available
+H-0025,Lahore,Johar Town,16084,1,"['Laundry service', 'Nearby bus stop', 'Electricity backup', 'Attached bathroom']",Not Available
+H-0026,Lahore,Gulberg,26332,2,"['AC room', 'WiFi', 'Separate washroom', 'Attached bathroom']",Not Available
+H-0027,Islamabad,G-10,7769,3,"['Laundry service', 'Security guard', 'Parking', 'AC room', 'Mess facility', 'Attached bathroom', 'Nearby bus stop']",Available
+H-0028,Multan,Shah Rukn-e-Alam,19858,2,"['WiFi', 'Laundry service', 'Water supply', 'Furnished', 'Parking', 'Electricity backup', 'Shared kitchen']",Available
+H-0029,Rawalpindi,Chandni Chowk,27723,1,"['Electricity backup', 'Attached bathroom', 'Nearby bus stop', 'Water supply']",Not Available
+H-0030,Islamabad,F-8,7568,3,"['Shared kitchen', 'Parking', 'Laundry service', 'Separate washroom']",Not Available
+H-0031,Lahore,Johar Town,23547,3,"['Security guard', 'WiFi', 'Nearby bus stop', 'Furnished', 'Electricity backup']",Available
+H-0032,Multan,Gulgasht Colony,8705,1,"['Attached bathroom', 'Electricity backup', 'Security guard', 'Separate washroom', 'Laundry service']",Available
+H-0033,Lahore,Johar Town,17548,1,"['Water supply', 'Nearby bus stop', 'Furnished', 'Separate washroom', 'Shared kitchen', 'AC room', 'Parking']",Available
+H-0034,Islamabad,F-8,28371,2,"['Attached bathroom', 'Separate washroom', 'Shared kitchen', 'Laundry service']",Available
+H-0035,Peshawar,Hayatabad,9003,3,"['Furnished', 'Parking', 'Nearby bus stop', 'Mess facility']",Available
+H-0036,Peshawar,University Town,16040,2,"['Separate washroom', 'WiFi', 'Mess facility', 'Electricity backup', 'Nearby bus stop', 'Water supply', 'Shared kitchen']",Available
+H-0037,Islamabad,G-11,22892,1,"['Separate washroom', 'Furnished', 'Security guard', 'Parking']",Not Available
+H-0038,Karachi,Clifton,7582,3,"['Furnished', 'Nearby bus stop', 'Security guard', 'Laundry service']",Not Available
+H-0039,Multan,Gulgasht Colony,13952,1,"['Parking', 'Shared kitchen', 'Attached bathroom', 'Nearby bus stop', 'WiFi', 'Laundry service', 'Furnished']",Not Available
+H-0040,Rawalpindi,Peshawar Road,25971,3,"['Mess facility', 'Electricity backup', 'Separate washroom', 'Furnished']",Available
+H-0041,Multan,Chowk Kumharanwala,25701,4,"['AC room', 'Furnished', 'Electricity backup', 'Shared kitchen', 'Parking', 'Nearby bus stop', 'WiFi']",Not Available
+H-0042,Rawalpindi,Chandni Chowk,23478,4,"['Shared kitchen', 'Parking', 'AC room', 'Mess facility', 'Water supply', 'Security guard']",Not Available
+H-0043,Faisalabad,Peoples Colony,15013,4,"['Nearby bus stop', 'Water supply', 'Separate washroom', 'Furnished']",Not Available
+H-0044,Peshawar,Hayatabad,21533,2,"['Separate washroom', 'Parking', 'Security guard', 'Furnished']",Available
+H-0045,Lahore,DHA,28489,2,"['WiFi', 'Attached bathroom', 'Shared kitchen', 'Separate washroom']",Not Available
+H-0046,Lahore,DHA,18345,3,"['Furnished', 'Parking', 'Nearby bus stop', 'Water supply', 'WiFi', 'AC room', 'Attached bathroom']",Available
+H-0047,Peshawar,Saddar,13795,2,"['WiFi', 'Laundry service', 'Furnished', 'AC room', 'Shared kitchen', 'Electricity backup']",Available
+H-0048,Multan,Shah Rukn-e-Alam,14726,3,"['Electricity backup', 'Laundry service', 'Shared kitchen', 'AC room', 'Furnished', 'Mess facility']",Not Available
+H-0049,Faisalabad,D Ground,15276,2,"['Parking', 'Nearby bus stop', 'Furnished', 'Electricity backup', 'AC room', 'WiFi', 'Water supply']",Not Available
+H-0050,Islamabad,Bahria Town,17953,3,"['Electricity backup', 'Shared kitchen', 'Nearby bus stop', 'Furnished']",Available
+H-0051,Karachi,Clifton,11998,3,"['Nearby bus stop', 'Shared kitchen', 'Mess facility', 'Laundry service', 'Water supply', 'Attached bathroom']",Available
+H-0052,Islamabad,Bahria Town,21782,1,"['AC room', 'Security guard', 'Water supply', 'Attached bathroom', 'Separate washroom']",Available
+H-0053,Islamabad,G-11,22212,2,"['AC room', 'WiFi', 'Mess facility', 'Security guard']",Not Available
+H-0054,Multan,Shah Rukn-e-Alam,7207,1,"['Separate washroom', 'Mess facility', 'Attached bathroom', 'Nearby bus stop']",Not Available
+H-0055,Rawalpindi,Peshawar Road,25243,4,"['Nearby bus stop', 'Mess facility', 'Attached bathroom', 'Water supply', 'Furnished']",Available
+H-0056,Multan,Chowk Kumharanwala,12862,2,"['WiFi', 'Parking', 'Laundry service', 'Mess facility']",Available
+H-0057,Lahore,Wapda Town,16572,1,"['Attached bathroom', 'Parking', 'Mess facility', 'Separate washroom']",Not Available
+H-0058,Karachi,DHA,14117,3,"['WiFi', 'Laundry service', 'Furnished', 'Mess facility', 'Shared kitchen']",Available
+H-0059,Multan,Chowk Kumharanwala,29660,2,"['Shared kitchen', 'AC room', 'Security guard', 'Nearby bus stop', 'Laundry service']",Not Available
+H-0060,Islamabad,G-10,17092,2,"['Water supply', 'Separate washroom', 'AC room', 'Security guard', 'Electricity backup', 'Furnished']",Available
+H-0061,Peshawar,Hayatabad,17730,1,"['Water supply', 'Mess facility', 'Electricity backup', 'Parking', 'Security guard', 'Shared kitchen', 'Attached bathroom']",Available
+H-0062,Lahore,Model Town,27789,2,"['Shared kitchen', 'Security guard', 'Laundry service', 'Water supply', 'AC room']",Available
+H-0063,Rawalpindi,Peshawar Road,15577,3,"['Nearby bus stop', 'Furnished', 'Shared kitchen', 'Separate washroom', 'Attached bathroom', 'Laundry service', 'AC room']",Available
+H-0064,Multan,Cantt,25932,1,"['Water supply', 'Electricity backup', 'Laundry service', 'Mess facility', 'Separate washroom', 'AC room', 'Nearby bus stop']",Not Available
+H-0065,Multan,Cantt,6942,3,"['AC room', 'Laundry service', 'Electricity backup', 'Shared kitchen', 'Separate washroom', 'Nearby bus stop', 'Attached bathroom']",Not Available
+H-0066,Karachi,Korangi,8080,2,"['Shared kitchen', 'AC room', 'Laundry service', 'Nearby bus stop', 'Parking']",Not Available
+H-0067,Faisalabad,Peoples Colony,21581,4,"['Separate washroom', 'Shared kitchen', 'Electricity backup', 'Water supply']",Not Available
+H-0068,Karachi,Korangi,21619,1,"['Water supply', 'Separate washroom', 'Laundry service', 'Parking', 'Mess facility', 'Shared kitchen']",Available
+H-0069,Islamabad,H-9,10602,3,"['Electricity backup', 'Attached bathroom', 'Water supply', 'Mess facility', 'Security guard']",Not Available
+H-0070,Peshawar,University Town,12335,3,"['Furnished', 'Laundry service', 'Separate washroom', 'Electricity backup']",Available
+H-0071,Islamabad,H-9,16349,1,"['Shared kitchen', 'Laundry service', 'Water supply', 'Mess facility', 'AC room']",Not Available
+H-0072,Faisalabad,Peoples Colony,11925,2,"['Attached bathroom', 'Separate washroom', 'Nearby bus stop', 'Laundry service', 'AC room', 'Security guard', 'Shared kitchen']",Not Available
+H-0073,Faisalabad,Jaranwala Road,22371,4,"['Nearby bus stop', 'Water supply', 'Mess facility', 'Attached bathroom', 'Electricity backup', 'Shared kitchen', 'Separate washroom']",Not Available
+H-0074,Karachi,DHA,13916,3,"['AC room', 'Electricity backup', 'Parking', 'WiFi', 'Mess facility', 'Security guard']",Available
+H-0075,Lahore,DHA,12153,3,"['Furnished', 'WiFi', 'Parking', 'Attached bathroom', 'Nearby bus stop', 'Shared kitchen']",Available
+H-0076,Karachi,Gulshan-e-Iqbal,22325,4,"['Mess facility', 'Security guard', 'Shared kitchen', 'Parking', 'Electricity backup', 'Laundry service', 'Furnished']",Not Available
+H-0077,Lahore,Johar Town,29433,1,"['Nearby bus stop', 'Mess facility', 'Parking', 'Laundry service']",Available
+H-0078,Lahore,DHA,23768,1,"['WiFi', 'Attached bathroom', 'Nearby bus stop', 'Mess facility', 'Electricity backup', 'Separate washroom', 'AC room']",Not Available
+H-0079,Multan,Cantt,26745,2,"['Laundry service', 'Shared kitchen', 'Parking', 'Water supply', 'AC room']",Available
+H-0080,Islamabad,G-10,14465,3,"['Separate washroom', 'AC room', 'Furnished', 'Attached bathroom']",Available
+H-0081,Faisalabad,D Ground,6779,2,"['Separate washroom', 'Furnished', 'Parking', 'Mess facility']",Not Available
+H-0082,Rawalpindi,Saddar,21263,2,"['Shared kitchen', 'Water supply', 'Electricity backup', 'Security guard', 'WiFi', 'Nearby bus stop', 'Furnished']",Not Available
+H-0083,Peshawar,University Town,13592,4,"['WiFi', 'Nearby bus stop', 'Mess facility', 'Laundry service', 'Separate washroom', 'Furnished']",Available
+H-0084,Multan,Shah Rukn-e-Alam,14847,1,"['Electricity backup', 'Water supply', 'Mess facility', 'WiFi']",Available
+H-0085,Karachi,Nazimabad,11367,1,"['Security guard', 'Mess facility', 'Attached bathroom', 'Furnished']",Not Available
+H-0086,Multan,Chowk Kumharanwala,20376,2,"['Attached bathroom', 'Security guard', 'Water supply', 'Furnished', 'WiFi', 'Nearby bus stop']",Available
+H-0087,Multan,Chowk Kumharanwala,10922,4,"['Security guard', 'Shared kitchen', 'WiFi', 'Parking', 'Separate washroom', 'Water supply']",Available
+H-0088,Islamabad,Bahria Town,9268,4,"['Parking', 'Furnished', 'Mess facility', 'Electricity backup', 'Security guard', 'Nearby bus stop']",Available
+H-0089,Islamabad,H-9,12018,2,"['Nearby bus stop', 'Furnished', 'WiFi', 'Laundry service', 'Separate washroom', 'Mess facility']",Not Available
+H-0090,Islamabad,G-10,11575,1,"['Water supply', 'Mess facility', 'Parking', 'Nearby bus stop', 'Furnished']",Available
+H-0091,Lahore,DHA,29243,3,"['Electricity backup', 'Parking', 'Attached bathroom', 'Security guard', 'WiFi', 'Mess facility', 'Nearby bus stop']",Not Available
+H-0092,Rawalpindi,Chandni Chowk,6351,2,"['Parking', 'Nearby bus stop', 'WiFi', 'Laundry service']",Available
+H-0093,Islamabad,Bahria Town,21120,3,"['Shared kitchen', 'Nearby bus stop', 'Security guard', 'WiFi']",Not Available
+H-0094,Rawalpindi,Saddar,9392,3,"['Attached bathroom', 'Shared kitchen', 'Furnished', 'Parking', 'WiFi', 'Nearby bus stop', 'Laundry service']",Available
+H-0095,Rawalpindi,Saddar,16555,2,"['Furnished', 'Parking', 'Attached bathroom', 'WiFi', 'Electricity backup', 'Mess facility']",Available
+H-0096,Karachi,Nazimabad,16844,1,"['AC room', 'WiFi', 'Parking', 'Furnished']",Available
+H-0097,Faisalabad,D Ground,27819,1,"['WiFi', 'Parking', 'Security guard', 'Separate washroom', 'Furnished']",Not Available
+H-0098,Karachi,Gulshan-e-Iqbal,13977,2,"['Parking', 'Shared kitchen', 'Laundry service', 'Water supply', 'Nearby bus stop']",Not Available
+H-0099,Faisalabad,D Ground,7466,3,"['Laundry service', 'Water supply', 'Security guard', 'Shared kitchen']",Available
+H-0100,Faisalabad,Peoples Colony,25803,4,"['Electricity backup', 'Shared kitchen', 'Security guard', 'Separate washroom']",Not Available
+H-0101,Rawalpindi,Saddar,22060,1,"['Security guard', 'Shared kitchen', 'Water supply', 'Attached bathroom']",Available
+H-0102,Multan,Shah Rukn-e-Alam,20246,1,"['Nearby bus stop', 'Water supply', 'Electricity backup', 'Security guard', 'AC room']",Available
+H-0103,Islamabad,G-10,8912,1,"['Security guard', 'Laundry service', 'WiFi', 'Attached bathroom', 'Parking', 'Separate washroom', 'Electricity backup']",Not Available
+H-0104,Multan,Chowk Kumharanwala,22225,3,"['Security guard', 'Attached bathroom', 'Laundry service', 'Mess facility']",Not Available
+H-0105,Multan,Chowk Kumharanwala,24793,3,"['Separate washroom', 'Attached bathroom', 'Mess facility', 'Water supply']",Not Available
+H-0106,Karachi,Clifton,12421,2,"['Attached bathroom', 'Water supply', 'Separate washroom', 'Parking', 'Electricity backup', 'Furnished']",Not Available
+H-0107,Peshawar,University Town,15086,2,"['Separate washroom', 'Shared kitchen', 'Security guard', 'Attached bathroom', 'Water supply']",Available
+H-0108,Peshawar,Saddar,26980,4,"['Electricity backup', 'Shared kitchen', 'Attached bathroom', 'WiFi']",Available
+H-0109,Peshawar,Hayatabad,22836,3,"['Parking', 'Attached bathroom', 'Security guard', 'WiFi', 'AC room']",Not Available
+H-0110,Rawalpindi,Chandni Chowk,9178,4,"['Nearby bus stop', 'WiFi', 'Water supply', 'Laundry service', 'Furnished']",Available
+H-0111,Karachi,Nazimabad,15287,3,"['Separate washroom', 'Nearby bus stop', 'Electricity backup', 'AC room', 'Security guard']",Available
+H-0112,Rawalpindi,Satellite Town,24297,2,"['Electricity backup', 'Laundry service', 'WiFi', 'Separate washroom']",Available
+H-0113,Rawalpindi,Satellite Town,16904,2,"['Nearby bus stop', 'Attached bathroom', 'Shared kitchen', 'Furnished', 'AC room']",Available
+H-0114,Lahore,Wapda Town,19695,4,"['Shared kitchen', 'Nearby bus stop', 'Attached bathroom', 'Furnished', 'Parking', 'AC room']",Not Available
+H-0115,Islamabad,H-9,20269,3,"['Nearby bus stop', 'Mess facility', 'Attached bathroom', 'Electricity backup']",Available
+H-0116,Faisalabad,Peoples Colony,20030,2,"['Parking', 'Laundry service', 'Mess facility', 'Security guard', 'Electricity backup', 'WiFi', 'Shared kitchen']",Not Available
+H-0117,Rawalpindi,Chandni Chowk,23732,2,"['Laundry service', 'Electricity backup', 'Furnished', 'Shared kitchen']",Available
+H-0118,Multan,Shah Rukn-e-Alam,11275,4,"['WiFi', 'Shared kitchen', 'Parking', 'AC room', 'Laundry service', 'Furnished', 'Electricity backup']",Available
+H-0119,Faisalabad,D Ground,15777,1,"['AC room', 'Separate washroom', 'Security guard', 'Shared kitchen', 'Nearby bus stop', 'Water supply', 'Electricity backup']",Not Available
+H-0120,Multan,Gulgasht Colony,13727,2,"['Parking', 'Laundry service', 'Separate washroom', 'Water supply', 'WiFi']",Available
+H-0121,Multan,Shah Rukn-e-Alam,19916,3,"['Laundry service', 'Furnished', 'Electricity backup', 'Mess facility']",Available
+H-0122,Peshawar,University Town,11683,2,"['Shared kitchen', 'Electricity backup', 'AC room', 'Mess facility', 'Security guard', 'Laundry service']",Available
+H-0123,Multan,Cantt,14270,1,"['Security guard', 'WiFi', 'Water supply', 'Shared kitchen', 'Parking', 'Electricity backup', 'Furnished']",Not Available
+H-0124,Faisalabad,D Ground,15831,2,"['Water supply', 'WiFi', 'Furnished', 'AC room', 'Electricity backup', 'Shared kitchen']",Available
+H-0125,Karachi,Clifton,29043,2,"['AC room', 'Furnished', 'Attached bathroom', 'Security guard', 'Laundry service', 'Parking', 'Shared kitchen']",Not Available
+H-0126,Islamabad,G-11,11847,4,"['WiFi', 'Water supply', 'Mess facility', 'Electricity backup']",Available
+H-0127,Faisalabad,Peoples Colony,14494,4,"['AC room', 'Attached bathroom', 'Furnished', 'Laundry service']",Available
+H-0128,Faisalabad,Jaranwala Road,18008,2,"['Nearby bus stop', 'Furnished', 'Water supply', 'Security guard', 'WiFi']",Available
+H-0129,Rawalpindi,Saddar,22174,1,"['Furnished', 'Parking', 'Separate washroom', 'Nearby bus stop', 'Attached bathroom']",Not Available
+H-0130,Multan,Gulgasht Colony,16266,3,"['Separate washroom', 'AC room', 'Nearby bus stop', 'Water supply', 'Attached bathroom']",Not Available
+H-0131,Karachi,Gulshan-e-Iqbal,24393,2,"['Security guard', 'Water supply', 'Attached bathroom', 'Shared kitchen', 'AC room', 'Electricity backup']",Not Available
+H-0132,Rawalpindi,Peshawar Road,24045,1,"['WiFi', 'Separate washroom', 'Furnished', 'Mess facility', 'AC room']",Available
+H-0133,Faisalabad,D Ground,11090,1,"['Nearby bus stop', 'Parking', 'Security guard', 'Shared kitchen', 'AC room', 'Laundry service']",Available
+H-0134,Lahore,Johar Town,13007,3,"['Water supply', 'Nearby bus stop', 'Parking', 'Separate washroom', 'WiFi', 'Security guard']",Available
+H-0135,Karachi,Clifton,24831,4,"['Nearby bus stop', 'Electricity backup', 'Furnished', 'Laundry service', 'Shared kitchen', 'WiFi']",Not Available
+H-0136,Peshawar,Saddar,19777,4,"['Attached bathroom', 'Nearby bus stop', 'WiFi', 'Mess facility', 'Separate washroom']",Available
+H-0137,Islamabad,F-8,22130,1,"['Mess facility', 'Shared kitchen', 'Electricity backup', 'Laundry service', 'Security guard', 'AC room']",Not Available
+H-0138,Islamabad,Bahria Town,23958,2,"['Electricity backup', 'Separate washroom', 'Mess facility', 'AC room', 'Security guard', 'Attached bathroom']",Not Available
+H-0139,Peshawar,University Town,12813,4,"['Parking', 'Electricity backup', 'Water supply', 'Separate washroom', 'Shared kitchen', 'Nearby bus stop']",Available
+H-0140,Karachi,Gulshan-e-Iqbal,21190,2,"['Security guard', 'Nearby bus stop', 'Water supply', 'Furnished', 'AC room', 'Electricity backup']",Available
+H-0141,Karachi,Clifton,15994,1,"['Furnished', 'Nearby bus stop', 'Separate washroom', 'WiFi']",Not Available
+H-0142,Islamabad,H-9,21935,2,"['Shared kitchen', 'Laundry service', 'WiFi', 'Electricity backup', 'Water supply', 'Mess facility', 'Parking']",Not Available
+H-0143,Peshawar,Kohat Road,8433,3,"['WiFi', 'Attached bathroom', 'AC room', 'Laundry service', 'Separate washroom', 'Parking']",Available
+H-0144,Faisalabad,Peoples Colony,29250,3,"['WiFi', 'Parking', 'Security guard', 'Attached bathroom', 'Separate washroom', 'Nearby bus stop']",Available
+H-0145,Faisalabad,Madina Town,9876,2,"['Water supply', 'Security guard', 'Separate washroom', 'Mess facility']",Not Available
+H-0146,Faisalabad,Peoples Colony,9142,2,"['Shared kitchen', 'Security guard', 'WiFi', 'Attached bathroom']",Available
+H-0147,Rawalpindi,Saddar,10253,1,"['Laundry service', 'Electricity backup', 'Furnished', 'Attached bathroom', 'Shared kitchen', 'Water supply', 'Mess facility']",Not Available
+H-0148,Karachi,Clifton,8108,4,"['Laundry service', 'Water supply', 'Furnished', 'WiFi', 'Security guard', 'Electricity backup', 'Shared kitchen']",Not Available
+H-0149,Faisalabad,D Ground,22501,3,"['AC room', 'Furnished', 'Laundry service', 'WiFi', 'Security guard', 'Water supply', 'Mess facility']",Available
+H-0150,Islamabad,Blue Area,14087,2,"['Separate washroom', 'WiFi', 'Electricity backup', 'Mess facility', 'AC room', 'Water supply']",Not Available
+H-0151,Lahore,Wapda Town,14592,3,"['Electricity backup', 'Shared kitchen', 'AC room', 'Attached bathroom', 'Parking', 'WiFi']",Available
+H-0152,Lahore,Gulberg,17563,4,"['Electricity backup', 'AC room', 'Furnished', 'Nearby bus stop', 'Security guard', 'Shared kitchen']",Available
+H-0153,Rawalpindi,Peshawar Road,27722,1,"['Nearby bus stop', 'Laundry service', 'Attached bathroom', 'Electricity backup', 'Security guard', 'Furnished', 'Parking']",Not Available
+H-0154,Karachi,DHA,18367,2,"['Laundry service', 'WiFi', 'Security guard', 'Attached bathroom', 'Furnished', 'Nearby bus stop']",Available
+H-0155,Rawalpindi,Chandni Chowk,19599,4,"['Water supply', 'Shared kitchen', 'Electricity backup', 'Separate washroom']",Available
+H-0156,Lahore,Wapda Town,26750,2,"['Separate washroom', 'Water supply', 'WiFi', 'Attached bathroom', 'Electricity backup', 'Shared kitchen', 'Laundry service']",Available
+H-0157,Peshawar,Hayatabad,8013,3,"['Parking', 'WiFi', 'Separate washroom', 'Shared kitchen', 'Attached bathroom', 'Mess facility', 'Furnished']",Available
+H-0158,Rawalpindi,Chandni Chowk,20052,2,"['Laundry service', 'Furnished', 'Parking', 'Electricity backup', 'Mess facility', 'Separate washroom']",Not Available
+H-0159,Karachi,Korangi,15419,4,"['WiFi', 'Security guard', 'Parking', 'Attached bathroom', 'Mess facility']",Available
+H-0160,Karachi,Gulshan-e-Iqbal,25012,2,"['AC room', 'Laundry service', 'Electricity backup', 'Parking', 'Security guard', 'Furnished', 'Shared kitchen']",Available
+H-0161,Islamabad,F-8,14689,4,"['AC room', 'Nearby bus stop', 'Shared kitchen', 'Electricity backup', 'Mess facility', 'Laundry service', 'Attached bathroom']",Available
+H-0162,Multan,Shah Rukn-e-Alam,15143,2,"['Parking', 'Security guard', 'WiFi', 'Water supply', 'Attached bathroom']",Not Available
+H-0163,Faisalabad,Madina Town,27225,3,"['Attached bathroom', 'Laundry service', 'Security guard', 'Furnished', 'Separate washroom', 'Parking', 'Water supply']",Available
+H-0164,Karachi,Gulshan-e-Iqbal,28331,1,"['Mess facility', 'Nearby bus stop', 'Parking', 'Security guard', 'Attached bathroom', 'Electricity backup']",Available
+H-0165,Peshawar,University Town,27606,2,"['Shared kitchen', 'AC room', 'Nearby bus stop', 'Security guard', 'Parking', 'Furnished', 'Laundry service']",Available
+H-0166,Peshawar,University Town,28900,3,"['Laundry service', 'Shared kitchen', 'Separate washroom', 'Nearby bus stop']",Not Available
+H-0167,Faisalabad,Jaranwala Road,22493,2,"['Water supply', 'Nearby bus stop', 'Electricity backup', 'AC room']",Available
+H-0168,Rawalpindi,Chandni Chowk,22116,2,"['AC room', 'Shared kitchen', 'Electricity backup', 'Parking']",Not Available
+H-0169,Karachi,Nazimabad,28170,1,"['Separate washroom', 'Electricity backup', 'Parking', 'WiFi', 'Shared kitchen', 'Nearby bus stop', 'Security guard']",Not Available
+H-0170,Peshawar,University Town,17134,1,"['Parking', 'Security guard', 'Separate washroom', 'Furnished']",Available
+H-0171,Peshawar,Kohat Road,26198,1,"['Electricity backup', 'Parking', 'Mess facility', 'Attached bathroom', 'Nearby bus stop', 'Security guard']",Available
+H-0172,Karachi,DHA,18044,3,"['Separate washroom', 'Laundry service', 'Mess facility', 'Shared kitchen', 'Parking', 'Water supply', 'Nearby bus stop']",Available
+H-0173,Lahore,DHA,24544,4,"['Mess facility', 'Nearby bus stop', 'Water supply', 'Parking', 'Separate washroom', 'Attached bathroom']",Available
+H-0174,Faisalabad,D Ground,26993,2,"['Electricity backup', 'Water supply', 'Furnished', 'AC room']",Available
+H-0175,Faisalabad,Jaranwala Road,11286,2,"['WiFi', 'Parking', 'Nearby bus stop', 'Separate washroom', 'Furnished']",Not Available
+H-0176,Faisalabad,D Ground,16887,3,"['Separate washroom', 'Parking', 'WiFi', 'AC room', 'Furnished']",Not Available
+H-0177,Peshawar,Hayatabad,19622,1,"['Mess facility', 'Furnished', 'Shared kitchen', 'Parking', 'Separate washroom', 'Attached bathroom', 'Electricity backup']",Not Available
+H-0178,Lahore,Wapda Town,28653,1,"['Water supply', 'Nearby bus stop', 'Attached bathroom', 'Security guard']",Available
+H-0179,Multan,Shah Rukn-e-Alam,10307,2,"['AC room', 'Attached bathroom', 'Laundry service', 'Mess facility', 'Electricity backup']",Available
+H-0180,Islamabad,F-8,25337,1,"['WiFi', 'Security guard', 'Separate washroom', 'Parking', 'AC room', 'Shared kitchen', 'Furnished']",Not Available
+H-0181,Rawalpindi,Chandni Chowk,18446,1,"['Laundry service', 'Separate washroom', 'Mess facility', 'WiFi', 'Nearby bus stop']",Not Available
+H-0182,Karachi,DHA,20238,2,"['Furnished', 'Separate washroom', 'Nearby bus stop', 'Security guard', 'Mess facility']",Available
+H-0183,Multan,Gulgasht Colony,9686,4,"['Security guard', 'Parking', 'WiFi', 'Electricity backup', 'Shared kitchen']",Available
+H-0184,Islamabad,G-10,13886,4,"['Mess facility', 'AC room', 'Parking', 'Attached bathroom', 'Nearby bus stop', 'WiFi', 'Shared kitchen']",Available
+H-0185,Islamabad,Bahria Town,7247,1,"['Water supply', 'Laundry service', 'Separate washroom', 'Shared kitchen', 'Nearby bus stop']",Available
+H-0186,Multan,Gulgasht Colony,17320,3,"['Separate washroom', 'Mess facility', 'Attached bathroom', 'Parking', 'Security guard']",Available
+H-0187,Multan,Shah Rukn-e-Alam,29125,4,"['Mess facility', 'Separate washroom', 'Furnished', 'Nearby bus stop']",Available
+H-0188,Lahore,Model Town,11460,2,"['Nearby bus stop', 'Electricity backup', 'Laundry service', 'Parking', 'WiFi']",Not Available
+H-0189,Faisalabad,Jaranwala Road,16787,2,"['WiFi', 'AC room', 'Shared kitchen', 'Nearby bus stop', 'Water supply', 'Laundry service', 'Furnished']",Available
+H-0190,Peshawar,Hayatabad,22487,1,"['Security guard', 'Electricity backup', 'Parking', 'Attached bathroom', 'Furnished']",Available
+H-0191,Multan,Chowk Kumharanwala,23384,3,"['Separate washroom', 'Electricity backup', 'Mess facility', 'Security guard', 'Parking']",Not Available
+H-0192,Peshawar,University Town,17194,2,"['Nearby bus stop', 'Attached bathroom', 'Water supply', 'Furnished', 'Shared kitchen', 'WiFi']",Available
+H-0193,Islamabad,F-8,13259,3,"['Laundry service', 'Parking', 'Furnished', 'Electricity backup']",Not Available
+H-0194,Islamabad,G-10,21238,3,"['Mess facility', 'Shared kitchen', 'Water supply', 'Furnished']",Available
+H-0195,Islamabad,H-9,22869,4,"['Electricity backup', 'Security guard', 'Attached bathroom', 'Laundry service', 'Nearby bus stop', 'Mess facility']",Not Available
+H-0196,Islamabad,Bahria Town,10644,1,"['Parking', 'Furnished', 'AC room', 'Security guard', 'Shared kitchen']",Available
+H-0197,Karachi,Nazimabad,12160,4,"['WiFi', 'Water supply', 'Security guard', 'Shared kitchen', 'Electricity backup', 'Parking']",Available
+H-0198,Islamabad,H-9,11920,4,"['Water supply', 'Mess facility', 'Shared kitchen', 'Parking', 'Furnished', 'AC room', 'Security guard']",Available
+H-0199,Multan,Shah Rukn-e-Alam,6813,4,"['Laundry service', 'Furnished', 'Water supply', 'Mess facility']",Available
+H-0200,Islamabad,H-9,22586,3,"['Mess facility', 'AC room', 'Water supply', 'Nearby bus stop', 'Security guard']",Not Available
+H-0201,Islamabad,G-11,14205,3,"['Electricity backup', 'AC room', 'Separate washroom', 'Laundry service']",Available
+H-0202,Islamabad,H-9,9402,2,"['Laundry service', 'Furnished', 'AC room', 'Mess facility', 'Water supply']",Not Available
+H-0203,Peshawar,Saddar,8390,4,"['Mess facility', 'AC room', 'Electricity backup', 'Security guard', 'Parking']",Not Available
+H-0204,Multan,Chowk Kumharanwala,26936,1,"['WiFi', 'Nearby bus stop', 'Parking', 'Separate washroom', 'Mess facility', 'Water supply']",Available
+H-0205,Lahore,Wapda Town,10223,2,"['Laundry service', 'Electricity backup', 'WiFi', 'Shared kitchen', 'Furnished', 'Mess facility']",Not Available
+H-0206,Faisalabad,Peoples Colony,20933,2,"['Electricity backup', 'Water supply', 'Laundry service', 'AC room', 'Security guard', 'WiFi', 'Nearby bus stop']",Not Available
+H-0207,Rawalpindi,Satellite Town,10467,4,"['Water supply', 'Separate washroom', 'Security guard', 'Shared kitchen', 'Mess facility', 'Furnished']",Available
+H-0208,Islamabad,H-9,28954,2,"['Parking', 'WiFi', 'Security guard', 'Water supply']",Available
+H-0209,Rawalpindi,Satellite Town,13953,3,"['Mess facility', 'Furnished', 'AC room', 'Shared kitchen', 'Separate washroom', 'Nearby bus stop']",Not Available
+H-0210,Peshawar,University Town,15806,2,"['AC room', 'Separate washroom', 'Furnished', 'WiFi']",Not Available
+H-0211,Rawalpindi,Satellite Town,21138,1,"['AC room', 'Parking', 'WiFi', 'Nearby bus stop', 'Shared kitchen', 'Water supply']",Available
+H-0212,Islamabad,Blue Area,28469,3,"['Shared kitchen', 'Furnished', 'Parking', 'Electricity backup', 'Security guard']",Available
+H-0213,Islamabad,Blue Area,14005,1,"['Security guard', 'AC room', 'Nearby bus stop', 'Furnished', 'Separate washroom']",Available
+H-0214,Islamabad,H-9,13829,4,"['Attached bathroom', 'Mess facility', 'Security guard', 'Separate washroom', 'Nearby bus stop', 'Electricity backup']",Available
+H-0215,Multan,Chowk Kumharanwala,20786,4,"['Electricity backup', 'AC room', 'Shared kitchen', 'WiFi', 'Mess facility', 'Attached bathroom']",Not Available
+H-0216,Rawalpindi,Satellite Town,9097,1,"['Security guard', 'Mess facility', 'Attached bathroom', 'Furnished']",Not Available
+H-0217,Peshawar,Kohat Road,25911,4,"['Attached bathroom', 'Laundry service', 'Nearby bus stop', 'WiFi', 'Furnished', 'Shared kitchen']",Available
+H-0218,Peshawar,Hayatabad,24356,3,"['Attached bathroom', 'Electricity backup', 'Parking', 'Nearby bus stop', 'Shared kitchen', 'Security guard']",Available
+H-0219,Peshawar,Kohat Road,27102,3,"['Security guard', 'Separate washroom', 'Furnished', 'Parking', 'Water supply', 'Mess facility']",Available
+H-0220,Karachi,Korangi,7197,3,"['Parking', 'Electricity backup', 'AC room', 'Laundry service']",Available
+H-0221,Rawalpindi,Chandni Chowk,27505,4,"['Mess facility', 'Nearby bus stop', 'Security guard', 'Furnished', 'Attached bathroom']",Available
+H-0222,Lahore,Gulberg,9761,3,"['Mess facility', 'Water supply', 'Attached bathroom', 'Security guard', 'Laundry service', 'Shared kitchen', 'Furnished']",Available
+H-0223,Faisalabad,Peoples Colony,12723,2,"['WiFi', 'Separate washroom', 'Shared kitchen', 'Nearby bus stop', 'Security guard', 'Attached bathroom', 'Laundry service']",Available
+H-0224,Peshawar,University Town,22777,4,"['Laundry service', 'Attached bathroom', 'Security guard', 'Water supply', 'AC room', 'Nearby bus stop']",Not Available
+H-0225,Rawalpindi,Satellite Town,17955,1,"['Electricity backup', 'Furnished', 'Separate washroom', 'Attached bathroom', 'Water supply', 'Parking']",Available
+H-0226,Multan,Shah Rukn-e-Alam,17163,1,"['Separate washroom', 'Parking', 'WiFi', 'Nearby bus stop']",Available
+H-0227,Rawalpindi,Chandni Chowk,8505,3,"['Security guard', 'Laundry service', 'AC room', 'Attached bathroom', 'Electricity backup', 'Mess facility']",Available
+H-0228,Lahore,DHA,8203,4,"['Security guard', 'Electricity backup', 'Shared kitchen', 'AC room']",Available
+H-0229,Peshawar,Saddar,22904,4,"['Attached bathroom', 'Mess facility', 'Furnished', 'AC room', 'Parking']",Available
+H-0230,Multan,Gulgasht Colony,9381,1,"['Water supply', 'Laundry service', 'Separate washroom', 'Shared kitchen']",Not Available
+H-0231,Islamabad,Blue Area,17429,3,"['Separate washroom', 'Furnished', 'Nearby bus stop', 'AC room']",Not Available
+H-0232,Peshawar,Saddar,15933,1,"['Electricity backup', 'Security guard', 'AC room', 'Laundry service', 'Mess facility']",Available
+H-0233,Lahore,Wapda Town,10982,3,"['Separate washroom', 'Attached bathroom', 'Parking', 'Mess facility', 'Laundry service', 'AC room']",Available
+H-0234,Rawalpindi,Chandni Chowk,29195,3,"['Laundry service', 'Separate washroom', 'Mess facility', 'WiFi', 'Shared kitchen', 'Security guard']",Not Available
+H-0235,Karachi,Korangi,22671,3,"['Shared kitchen', 'Furnished', 'Mess facility', 'Nearby bus stop', 'WiFi']",Not Available
+H-0236,Rawalpindi,Saddar,16559,2,"['Mess facility', 'Separate washroom', 'Laundry service', 'Furnished', 'AC room']",Not Available
+H-0237,Lahore,DHA,15354,4,"['Nearby bus stop', 'Furnished', 'AC room', 'Parking', 'Shared kitchen', 'Mess facility', 'Laundry service']",Not Available
+H-0238,Islamabad,G-10,28682,4,"['Parking', 'Shared kitchen', 'Water supply', 'Nearby bus stop', 'Mess facility', 'Security guard']",Available
+H-0239,Lahore,Gulberg,15082,3,"['Parking', 'Shared kitchen', 'Electricity backup', 'Nearby bus stop', 'Furnished']",Available
+H-0240,Faisalabad,Jaranwala Road,22052,1,"['Water supply', 'AC room', 'Separate washroom', 'Electricity backup', 'WiFi']",Not Available
+H-0241,Multan,Shah Rukn-e-Alam,26599,1,"['WiFi', 'Electricity backup', 'Shared kitchen', 'Attached bathroom']",Available
+H-0242,Faisalabad,Madina Town,16895,1,"['WiFi', 'AC room', 'Electricity backup', 'Security guard', 'Attached bathroom', 'Nearby bus stop', 'Furnished']",Not Available
+H-0243,Peshawar,Kohat Road,16377,2,"['Nearby bus stop', 'Separate washroom', 'Shared kitchen', 'Electricity backup']",Available
+H-0244,Peshawar,University Town,21295,3,"['Separate washroom', 'Parking', 'WiFi', 'Furnished', 'Security guard', 'Attached bathroom']",Not Available
+H-0245,Rawalpindi,Satellite Town,15266,2,"['Furnished', 'AC room', 'Electricity backup', 'Nearby bus stop', 'Water supply', 'WiFi']",Not Available
+H-0246,Faisalabad,Madina Town,15877,1,"['Separate washroom', 'Mess facility', 'Laundry service', 'Furnished', 'Water supply', 'Electricity backup', 'Parking']",Available
+H-0247,Multan,Shah Rukn-e-Alam,7946,3,"['Security guard', 'Parking', 'WiFi', 'Electricity backup']",Available
+H-0248,Rawalpindi,Chandni Chowk,20927,1,"['Furnished', 'Mess facility', 'Nearby bus stop', 'WiFi', 'Attached bathroom', 'Security guard']",Not Available
+H-0249,Peshawar,Saddar,27610,1,"['WiFi', 'Attached bathroom', 'AC room', 'Nearby bus stop']",Available
+H-0250,Karachi,Korangi,6564,2,"['Attached bathroom', 'AC room', 'Separate washroom', 'Security guard', 'Nearby bus stop']",Not Available
+H-0251,Faisalabad,D Ground,10618,1,"['Shared kitchen', 'Parking', 'Attached bathroom', 'AC room', 'Nearby bus stop']",Not Available
+H-0252,Rawalpindi,Chandni Chowk,15189,2,"['Separate washroom', 'Nearby bus stop', 'Security guard', 'Laundry service', 'Electricity backup', 'Parking', 'Furnished']",Available
+H-0253,Rawalpindi,Chandni Chowk,8845,4,"['Laundry service', 'Mess facility', 'Nearby bus stop', 'AC room']",Available
+H-0254,Peshawar,Kohat Road,25607,4,"['Furnished', 'AC room', 'Water supply', 'Nearby bus stop', 'Electricity backup', 'Security guard', 'Shared kitchen']",Not Available
+H-0255,Multan,Cantt,15612,2,"['Electricity backup', 'Attached bathroom', 'Mess facility', 'Furnished']",Not Available
+H-0256,Lahore,Johar Town,17839,3,"['WiFi', 'Mess facility', 'Furnished', 'Separate washroom']",Available
+H-0257,Karachi,Korangi,10017,2,"['Security guard', 'Electricity backup', 'Laundry service', 'Attached bathroom', 'Water supply', 'Separate washroom', 'Mess facility']",Available
+H-0258,Lahore,Gulberg,22045,4,"['AC room', 'WiFi', 'Mess facility', 'Furnished', 'Laundry service', 'Security guard']",Available
+H-0259,Karachi,Gulshan-e-Iqbal,21592,3,"['Attached bathroom', 'Electricity backup', 'Shared kitchen', 'Mess facility', 'Laundry service']",Not Available
+H-0260,Faisalabad,D Ground,10387,4,"['Parking', 'Electricity backup', 'Attached bathroom', 'Separate washroom', 'Water supply', 'WiFi', 'Nearby bus stop']",Available
+H-0261,Karachi,DHA,20150,2,"['Electricity backup', 'Laundry service', 'Nearby bus stop', 'AC room', 'Water supply', 'Parking', 'WiFi']",Not Available
+H-0262,Faisalabad,Madina Town,6109,1,"['Security guard', 'Shared kitchen', 'Mess facility', 'Separate washroom', 'Furnished']",Available
+H-0263,Rawalpindi,Peshawar Road,17929,2,"['Parking', 'Security guard', 'Water supply', 'Mess facility', 'Separate washroom', 'AC room']",Available
+H-0264,Lahore,DHA,15592,1,"['Separate washroom', 'WiFi', 'Electricity backup', 'Security guard']",Not Available
+H-0265,Karachi,Gulshan-e-Iqbal,22014,1,"['Nearby bus stop', 'Electricity backup', 'Mess facility', 'Attached bathroom']",Available
+H-0266,Rawalpindi,Saddar,10621,4,"['Shared kitchen', 'Security guard', 'Electricity backup', 'WiFi', 'Separate washroom', 'Attached bathroom']",Not Available
+H-0267,Peshawar,University Town,10021,4,"['Furnished', 'Electricity backup', 'Water supply', 'Nearby bus stop', 'Shared kitchen']",Available
+H-0268,Karachi,Clifton,26417,3,"['Nearby bus stop', 'Furnished', 'Laundry service', 'Attached bathroom', 'Mess facility', 'Shared kitchen', 'Electricity backup']",Not Available
+H-0269,Islamabad,F-8,19344,2,"['Furnished', 'Parking', 'Electricity backup', 'Shared kitchen']",Not Available
+H-0270,Lahore,DHA,18574,4,"['Laundry service', 'WiFi', 'Mess facility', 'Parking']",Not Available
+H-0271,Rawalpindi,Saddar,13597,3,"['Laundry service', 'Separate washroom', 'Attached bathroom', 'AC room']",Not Available
+H-0272,Rawalpindi,Chandni Chowk,20658,4,"['Parking', 'Laundry service', 'Shared kitchen', 'Water supply', 'Electricity backup', 'AC room', 'Separate washroom']",Available
+H-0273,Faisalabad,Peoples Colony,27372,4,"['Parking', 'Separate washroom', 'Furnished', 'Water supply']",Available
+H-0274,Faisalabad,D Ground,25111,3,"['Security guard', 'Laundry service', 'Electricity backup', 'AC room']",Not Available
+H-0275,Peshawar,Hayatabad,24887,3,"['Separate washroom', 'AC room', 'Parking', 'WiFi', 'Laundry service']",Not Available
+H-0276,Faisalabad,Madina Town,6939,3,"['Security guard', 'Electricity backup', 'Attached bathroom', 'Water supply', 'Furnished', 'Laundry service']",Available
+H-0277,Multan,Chowk Kumharanwala,29281,4,"['Attached bathroom', 'WiFi', 'Laundry service', 'Electricity backup', 'Water supply', 'Shared kitchen', 'Parking']",Not Available
+H-0278,Faisalabad,Jaranwala Road,21142,3,"['Laundry service', 'Separate washroom', 'Security guard', 'Mess facility', 'WiFi', 'Attached bathroom', 'Nearby bus stop']",Available
+H-0279,Faisalabad,Peoples Colony,14692,1,"['Water supply', 'Parking', 'Nearby bus stop', 'Security guard']",Available
+H-0280,Karachi,Nazimabad,8996,1,"['Water supply', 'Security guard', 'AC room', 'WiFi', 'Shared kitchen', 'Nearby bus stop']",Not Available
+H-0281,Karachi,Clifton,12705,4,"['Separate washroom', 'WiFi', 'Parking', 'Electricity backup', 'Nearby bus stop', 'Shared kitchen', 'Laundry service']",Not Available
+H-0282,Faisalabad,Madina Town,22966,2,"['Electricity backup', 'Water supply', 'Security guard', 'Separate washroom', 'Mess facility']",Available
+H-0283,Islamabad,G-10,23811,4,"['AC room', 'Nearby bus stop', 'Water supply', 'Shared kitchen']",Not Available
+H-0284,Faisalabad,D Ground,12110,2,"['Electricity backup', 'AC room', 'WiFi', 'Shared kitchen', 'Separate washroom']",Not Available
+H-0285,Rawalpindi,Saddar,19296,1,"['Electricity backup', 'Water supply', 'Nearby bus stop', 'AC room', 'Laundry service', 'Attached bathroom']",Not Available
+H-0286,Rawalpindi,Satellite Town,29474,4,"['WiFi', 'Shared kitchen', 'Furnished', 'Laundry service', 'Attached bathroom', 'Parking', 'Security guard']",Not Available
+H-0287,Peshawar,University Town,21928,4,"['WiFi', 'Furnished', 'Parking', 'Separate washroom', 'Attached bathroom', 'Water supply']",Available
+H-0288,Rawalpindi,Chandni Chowk,16082,4,"['Furnished', 'Mess facility', 'WiFi', 'Separate washroom', 'Shared kitchen', 'Water supply']",Available
+H-0289,Karachi,Nazimabad,18262,1,"['Separate washroom', 'Nearby bus stop', 'Water supply', 'WiFi', 'Laundry service']",Not Available
+H-0290,Peshawar,Hayatabad,12792,4,"['Security guard', 'Electricity backup', 'Shared kitchen', 'WiFi', 'AC room', 'Water supply', 'Separate washroom']",Not Available
+H-0291,Faisalabad,D Ground,19680,1,"['Parking', 'Shared kitchen', 'Laundry service', 'Furnished', 'Separate washroom']",Available
+H-0292,Karachi,Gulshan-e-Iqbal,6562,1,"['Attached bathroom', 'AC room', 'Mess facility', 'WiFi', 'Security guard']",Available
+H-0293,Karachi,Gulshan-e-Iqbal,13042,2,"['Mess facility', 'WiFi', 'Laundry service', 'Security guard', 'Attached bathroom', 'Nearby bus stop', 'Water supply']",Available
+H-0294,Karachi,Gulshan-e-Iqbal,20923,3,"['Mess facility', 'Furnished', 'Security guard', 'Separate washroom']",Available
+H-0295,Karachi,Gulshan-e-Iqbal,22997,3,"['Separate washroom', 'Parking', 'Furnished', 'Laundry service']",Not Available
+H-0296,Faisalabad,Jaranwala Road,7582,4,"['AC room', 'Attached bathroom', 'Parking', 'Security guard', 'Mess facility']",Not Available
+H-0297,Lahore,Model Town,28510,4,"['Attached bathroom', 'WiFi', 'Furnished', 'Nearby bus stop', 'Electricity backup']",Not Available
+H-0298,Multan,Chowk Kumharanwala,26565,4,"['Electricity backup', 'Laundry service', 'Furnished', 'Parking']",Available
+H-0299,Peshawar,Kohat Road,13429,4,"['Separate washroom', 'AC room', 'Electricity backup', 'Furnished', 'Security guard', 'Laundry service']",Not Available
+H-0300,Lahore,Gulberg,23578,1,"['WiFi', 'AC room', 'Furnished', 'Nearby bus stop']",Available
+H-0301,Faisalabad,Peoples Colony,15480,4,"['Mess facility', 'Shared kitchen', 'Electricity backup', 'Parking', 'Separate washroom', 'Laundry service']",Not Available
+H-0302,Multan,Chowk Kumharanwala,10187,4,"['Attached bathroom', 'Shared kitchen', 'Furnished', 'Security guard', 'Laundry service', 'Water supply']",Not Available
+H-0303,Peshawar,University Town,21645,4,"['Mess facility', 'Electricity backup', 'AC room', 'Furnished', 'Parking']",Not Available
+H-0304,Rawalpindi,Satellite Town,8111,4,"['Separate washroom', 'Attached bathroom', 'Parking', 'Electricity backup', 'WiFi', 'Security guard', 'Water supply']",Not Available
+H-0305,Peshawar,Saddar,27048,3,"['Nearby bus stop', 'WiFi', 'Furnished', 'AC room', 'Mess facility', 'Parking']",Available
+H-0306,Lahore,Wapda Town,6261,1,"['Separate washroom', 'Attached bathroom', 'Mess facility', 'WiFi', 'Shared kitchen']",Available
+H-0307,Multan,Gulgasht Colony,14082,1,"['Electricity backup', 'AC room', 'Shared kitchen', 'Attached bathroom', 'Parking', 'Water supply']",Available
+H-0308,Lahore,Gulberg,8660,2,"['Mess facility', 'AC room', 'Water supply', 'WiFi', 'Parking', 'Laundry service']",Not Available
+H-0309,Islamabad,G-11,22716,4,"['Separate washroom', 'Security guard', 'Parking', 'WiFi', 'Laundry service', 'Attached bathroom', 'Electricity backup']",Available
+H-0310,Multan,Gulgasht Colony,6515,4,"['Water supply', 'WiFi', 'AC room', 'Mess facility', 'Attached bathroom']",Available
+H-0311,Faisalabad,Madina Town,23582,1,"['AC room', 'Water supply', 'Furnished', 'Shared kitchen', 'Attached bathroom', 'Electricity backup', 'Parking']",Available
+H-0312,Karachi,Clifton,19015,2,"['WiFi', 'Separate washroom', 'Nearby bus stop', 'Furnished']",Not Available
+H-0313,Peshawar,Kohat Road,25007,1,"['Nearby bus stop', 'Parking', 'Security guard', 'Furnished']",Not Available
+H-0314,Faisalabad,Peoples Colony,11319,3,"['Parking', 'Security guard', 'Electricity backup', 'Attached bathroom']",Available
+H-0315,Lahore,DHA,12470,2,"['Nearby bus stop', 'WiFi', 'Parking', 'Security guard', 'Electricity backup', 'Shared kitchen', 'Mess facility']",Available
+H-0316,Peshawar,Hayatabad,8319,1,"['Water supply', 'Laundry service', 'Parking', 'Nearby bus stop', 'AC room']",Not Available
+H-0317,Multan,Cantt,12471,2,"['AC room', 'Laundry service', 'Water supply', 'Nearby bus stop']",Available
+H-0318,Multan,Chowk Kumharanwala,16837,2,"['Nearby bus stop', 'Attached bathroom', 'Separate washroom', 'Mess facility']",Not Available
+H-0319,Rawalpindi,Saddar,29295,1,"['Security guard', 'Shared kitchen', 'Attached bathroom', 'Separate washroom']",Available
+H-0320,Karachi,Clifton,27496,1,"['Shared kitchen', 'Laundry service', 'Parking', 'Mess facility', 'WiFi', 'Electricity backup']",Available
+H-0321,Karachi,DHA,23840,4,"['Furnished', 'Water supply', 'AC room', 'Security guard', 'WiFi', 'Laundry service']",Not Available
+H-0322,Multan,Gulgasht Colony,15036,1,"['Separate washroom', 'Furnished', 'Security guard', 'Nearby bus stop']",Available
+H-0323,Multan,Shah Rukn-e-Alam,9960,4,"['Attached bathroom', 'Separate washroom', 'Electricity backup', 'AC room', 'Laundry service', 'WiFi']",Not Available
+H-0324,Rawalpindi,Satellite Town,7144,4,"['Electricity backup', 'Mess facility', 'Shared kitchen', 'Separate washroom', 'Parking', 'Water supply']",Available
+H-0325,Rawalpindi,Saddar,23842,1,"['Shared kitchen', 'Parking', 'Furnished', 'Attached bathroom', 'Security guard', 'Mess facility', 'Separate washroom']",Not Available
+H-0326,Faisalabad,Peoples Colony,20663,1,"['Security guard', 'WiFi', 'Furnished', 'Separate washroom', 'Nearby bus stop']",Not Available
+H-0327,Karachi,Nazimabad,27766,4,"['Attached bathroom', 'AC room', 'Water supply', 'Mess facility', 'Furnished', 'Parking', 'Nearby bus stop']",Not Available
+H-0328,Islamabad,H-9,29037,1,"['Laundry service', 'Shared kitchen', 'Security guard', 'AC room', 'Electricity backup', 'Water supply']",Available
+H-0329,Faisalabad,D Ground,29652,1,"['WiFi', 'Furnished', 'Parking', 'Electricity backup', 'Security guard', 'Laundry service', 'Attached bathroom']",Available
+H-0330,Rawalpindi,Saddar,23951,1,"['Security guard', 'Electricity backup', 'Laundry service', 'Furnished', 'Separate washroom', 'Water supply']",Available
+H-0331,Islamabad,Blue Area,19479,4,"['Shared kitchen', 'Furnished', 'WiFi', 'Parking', 'Attached bathroom']",Available
+H-0332,Peshawar,University Town,7086,1,"['Parking', 'Security guard', 'Water supply', 'Electricity backup', 'Laundry service']",Not Available
+H-0333,Lahore,Wapda Town,27124,4,"['Laundry service', 'Security guard', 'WiFi', 'Furnished', 'Parking', 'Shared kitchen']",Available
+H-0334,Islamabad,Blue Area,20745,1,"['WiFi', 'Attached bathroom', 'Electricity backup', 'Nearby bus stop', 'Laundry service', 'Shared kitchen']",Not Available
+H-0335,Islamabad,F-8,6125,2,"['Shared kitchen', 'Electricity backup', 'Mess facility', 'Laundry service']",Available
+H-0336,Faisalabad,Peoples Colony,11533,2,"['Electricity backup', 'Laundry service', 'Attached bathroom', 'Shared kitchen']",Not Available
+H-0337,Peshawar,University Town,7242,1,"['Mess facility', 'Separate washroom', 'Electricity backup', 'AC room', 'Nearby bus stop']",Not Available
+H-0338,Lahore,Model Town,20941,4,"['Parking', 'Security guard', 'Nearby bus stop', 'Water supply', 'Furnished', 'WiFi', 'Electricity backup']",Available
+H-0339,Rawalpindi,Satellite Town,13989,1,"['Shared kitchen', 'Mess facility', 'Separate washroom', 'WiFi', 'AC room', 'Electricity backup']",Available
+H-0340,Peshawar,Kohat Road,13750,2,"['Electricity backup', 'Mess facility', 'Nearby bus stop', 'WiFi', 'Attached bathroom', 'Laundry service', 'Furnished']",Not Available
+H-0341,Multan,Gulgasht Colony,18346,2,"['Laundry service', 'Parking', 'Mess facility', 'Security guard']",Available
+H-0342,Faisalabad,Peoples Colony,12313,1,"['Parking', 'Electricity backup', 'Laundry service', 'Furnished', 'Mess facility', 'Shared kitchen', 'AC room']",Not Available
+H-0343,Peshawar,Kohat Road,14519,2,"['Separate washroom', 'Water supply', 'Furnished', 'Laundry service']",Available
+H-0344,Lahore,DHA,18008,1,"['WiFi', 'Furnished', 'AC room', 'Electricity backup', 'Laundry service', 'Attached bathroom']",Not Available
+H-0345,Karachi,Gulshan-e-Iqbal,15686,2,"['Electricity backup', 'Mess facility', 'Nearby bus stop', 'Parking', 'Water supply', 'Attached bathroom']",Not Available
+H-0346,Karachi,DHA,16358,3,"['Security guard', 'Nearby bus stop', 'Shared kitchen', 'Parking', 'Mess facility', 'Electricity backup', 'Attached bathroom']",Not Available
+H-0347,Peshawar,Kohat Road,13860,1,"['Water supply', 'Shared kitchen', 'Nearby bus stop', 'Attached bathroom']",Not Available
+H-0348,Lahore,Model Town,22767,2,"['Nearby bus stop', 'Separate washroom', 'Security guard', 'Laundry service', 'Parking', 'Shared kitchen']",Not Available
+H-0349,Islamabad,Bahria Town,19045,2,"['AC room', 'WiFi', 'Laundry service', 'Parking', 'Electricity backup']",Not Available
+H-0350,Lahore,DHA,21921,2,"['Laundry service', 'Attached bathroom', 'Nearby bus stop', 'Shared kitchen', 'Furnished', 'Security guard', 'AC room']",Not Available
+H-0351,Multan,Cantt,28150,1,"['Laundry service', 'Security guard', 'Parking', 'Water supply']",Available
+H-0352,Faisalabad,Madina Town,25426,3,"['Shared kitchen', 'WiFi', 'Water supply', 'AC room', 'Electricity backup']",Available
+H-0353,Faisalabad,Jaranwala Road,16223,4,"['Mess facility', 'Security guard', 'Separate washroom', 'Shared kitchen', 'Water supply', 'Electricity backup', 'AC room']",Available
+H-0354,Peshawar,University Town,14206,3,"['Attached bathroom', 'Parking', 'Separate washroom', 'AC room', 'Furnished']",Not Available
+H-0355,Islamabad,F-8,27767,2,"['Furnished', 'Electricity backup', 'Attached bathroom', 'Security guard', 'Separate washroom', 'Water supply']",Not Available
+H-0356,Rawalpindi,Chandni Chowk,9653,3,"['AC room', 'Attached bathroom', 'Mess facility', 'Water supply', 'Laundry service', 'Nearby bus stop', 'Parking']",Available
+H-0357,Faisalabad,Madina Town,17288,3,"['Electricity backup', 'Nearby bus stop', 'Water supply', 'Separate washroom', 'Laundry service']",Not Available
+H-0358,Islamabad,Blue Area,6734,4,"['Shared kitchen', 'Security guard', 'AC room', 'Water supply', 'Nearby bus stop']",Available
+H-0359,Peshawar,University Town,7913,3,"['AC room', 'Shared kitchen', 'Mess facility', 'Attached bathroom', 'Security guard']",Not Available
+H-0360,Peshawar,University Town,14424,2,"['Water supply', 'Laundry service', 'Electricity backup', 'AC room', 'WiFi', 'Separate washroom', 'Attached bathroom']",Available
+H-0361,Faisalabad,Jaranwala Road,20844,3,"['Mess facility', 'Furnished', 'Nearby bus stop', 'WiFi']",Not Available
+H-0362,Lahore,DHA,25821,4,"['Parking', 'Shared kitchen', 'Laundry service', 'Electricity backup', 'Attached bathroom']",Not Available
+H-0363,Karachi,Korangi,16762,3,"['Security guard', 'Parking', 'Shared kitchen', 'Separate washroom', 'Furnished', 'Attached bathroom', 'Laundry service']",Not Available
+H-0364,Islamabad,G-10,14668,3,"['Attached bathroom', 'Security guard', 'Laundry service', 'Parking', 'Furnished', 'WiFi', 'Mess facility']",Available
+H-0365,Islamabad,H-9,17504,1,"['Shared kitchen', 'Separate washroom', 'AC room', 'Electricity backup', 'Laundry service']",Not Available
+H-0366,Multan,Gulgasht Colony,22056,3,"['Water supply', 'Parking', 'WiFi', 'AC room', 'Laundry service']",Available
+H-0367,Faisalabad,D Ground,9134,4,"['Mess facility', 'Attached bathroom', 'WiFi', 'Shared kitchen', 'Electricity backup']",Available
+H-0368,Karachi,DHA,18506,2,"['Mess facility', 'Laundry service', 'Water supply', 'WiFi']",Available
+H-0369,Peshawar,University Town,13211,2,"['Shared kitchen', 'Furnished', 'AC room', 'WiFi', 'Attached bathroom']",Available
+H-0370,Multan,Gulgasht Colony,6078,1,"['Security guard', 'Parking', 'Water supply', 'Nearby bus stop']",Not Available
+H-0371,Karachi,Nazimabad,16250,2,"['AC room', 'Parking', 'Shared kitchen', 'Water supply', 'Furnished']",Available
+H-0372,Rawalpindi,Satellite Town,20088,2,"['Laundry service', 'Security guard', 'AC room', 'Shared kitchen']",Not Available
+H-0373,Islamabad,F-8,19530,2,"['Separate washroom', 'WiFi', 'Parking', 'Water supply']",Available
+H-0374,Karachi,DHA,7848,1,"['WiFi', 'Security guard', 'Shared kitchen', 'Laundry service', 'Mess facility', 'AC room']",Available
+H-0375,Karachi,Korangi,7231,2,"['Shared kitchen', 'Nearby bus stop', 'WiFi', 'Water supply']",Not Available
+H-0376,Lahore,DHA,11069,1,"['Shared kitchen', 'Mess facility', 'Parking', 'Furnished']",Available
+H-0377,Karachi,Korangi,23361,1,"['Mess facility', 'Attached bathroom', 'Separate washroom', 'AC room', 'Parking', 'Laundry service']",Available
+H-0378,Faisalabad,Peoples Colony,10990,3,"['AC room', 'Electricity backup', 'Laundry service', 'Security guard', 'Shared kitchen']",Available
+H-0379,Peshawar,Saddar,29129,1,"['Separate washroom', 'WiFi', 'Mess facility', 'Nearby bus stop']",Not Available
+H-0380,Rawalpindi,Saddar,7844,3,"['Security guard', 'Shared kitchen', 'WiFi', 'Furnished']",Not Available
+H-0381,Faisalabad,D Ground,22906,3,"['Attached bathroom', 'Shared kitchen', 'Nearby bus stop', 'Separate washroom', 'Security guard', 'Water supply']",Not Available
+H-0382,Peshawar,University Town,16201,2,"['Mess facility', 'Parking', 'Security guard', 'Laundry service', 'Separate washroom', 'AC room', 'Water supply']",Available
+H-0383,Lahore,DHA,7517,3,"['Separate washroom', 'Laundry service', 'Shared kitchen', 'Parking', 'Security guard', 'Mess facility']",Available
+H-0384,Lahore,Gulberg,14661,3,"['Shared kitchen', 'AC room', 'Parking', 'Attached bathroom', 'Security guard', 'Furnished', 'Mess facility']",Available
+H-0385,Peshawar,Saddar,29839,3,"['Separate washroom', 'Attached bathroom', 'AC room', 'WiFi']",Available
+H-0386,Islamabad,G-11,26685,2,"['Nearby bus stop', 'AC room', 'Parking', 'Mess facility', 'Electricity backup']",Available
+H-0387,Multan,Shah Rukn-e-Alam,16179,4,"['Shared kitchen', 'Nearby bus stop', 'Electricity backup', 'Parking', 'Security guard']",Available
+H-0388,Lahore,DHA,10027,4,"['WiFi', 'Water supply', 'Separate washroom', 'Nearby bus stop']",Not Available
+H-0389,Multan,Shah Rukn-e-Alam,21421,1,"['Separate washroom', 'AC room', 'Security guard', 'WiFi', 'Mess facility']",Available
+H-0390,Peshawar,Kohat Road,18570,4,"['Furnished', 'AC room', 'Shared kitchen', 'Parking', 'Electricity backup', 'Mess facility']",Available
+H-0391,Karachi,Clifton,11377,4,"['Water supply', 'Parking', 'Attached bathroom', 'Security guard']",Not Available
+H-0392,Lahore,DHA,7067,2,"['Laundry service', 'Parking', 'Furnished', 'Nearby bus stop', 'WiFi', 'Security guard', 'AC room']",Available
+H-0393,Peshawar,Kohat Road,13180,1,"['AC room', 'Separate washroom', 'Laundry service', 'WiFi', 'Parking', 'Shared kitchen']",Available
+H-0394,Rawalpindi,Saddar,14121,2,"['Security guard', 'Electricity backup', 'Separate washroom', 'Water supply', 'Attached bathroom', 'Mess facility']",Available
+H-0395,Karachi,Gulshan-e-Iqbal,20648,3,"['Electricity backup', 'AC room', 'Furnished', 'Shared kitchen']",Available
+H-0396,Islamabad,H-9,15139,4,"['Shared kitchen', 'Mess facility', 'Furnished', 'Water supply', 'Electricity backup', 'Attached bathroom']",Available
+H-0397,Multan,Gulgasht Colony,12038,1,"['Parking', 'Security guard', 'Nearby bus stop', 'Separate washroom', 'Laundry service']",Available
+H-0398,Multan,Shah Rukn-e-Alam,27610,1,"['Water supply', 'Separate washroom', 'Nearby bus stop', 'Shared kitchen', 'Laundry service']",Available
+H-0399,Faisalabad,Jaranwala Road,15708,2,"['Attached bathroom', 'Separate washroom', 'Mess facility', 'Nearby bus stop', 'Shared kitchen', 'Laundry service']",Available
+H-0400,Multan,Cantt,18503,3,"['Mess facility', 'Attached bathroom', 'Shared kitchen', 'WiFi', 'AC room', 'Laundry service', 'Parking']",Available
